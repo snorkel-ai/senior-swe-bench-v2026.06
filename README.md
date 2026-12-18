@@ -33,3 +33,15 @@ harbor run -d snorkel-ai/senior-swe-bench-v2026.06 -a $AGENT -m $MODEL
 # Option 2: via GitHub repo
 harbor run --repo snorkel-ai/senior-swe-bench-v2026.06 -a $AGENT -m $MODEL
 ```
+
+## License
+
+Everything Snorkel AI wrote in this repository (task instructions, task
+configuration, Dockerfiles, rubrics, and the grading harness) is released
+under the [MIT License](LICENSE).
+
+Each task also includes the upstream project's reference patch
+(`solution/oracle.patch` and `tests/judge/oracle.patch`). Those files are
+upstream code and stay under the upstream project's own license. See
+[NOTICE](NOTICE) for the per-project list and [LICENSES/](LICENSES/) for the
+full upstream license texts.

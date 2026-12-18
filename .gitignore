@@ -2,5 +2,9 @@
 !/.gitignore
 !/README.md
 !/dataset.toml
+!/LICENSE
+!/NOTICE
+!/LICENSES/
+!/LICENSES/**
 !/tasks/
 !/tasks/**

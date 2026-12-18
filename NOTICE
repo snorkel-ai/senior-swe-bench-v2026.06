@@ -1,0 +1,43 @@
+Senior SWE-Bench (v2026.06)
+Copyright (c) 2026 Snorkel AI, Inc.
+
+Material authored by Snorkel AI in this repository is licensed under the MIT
+License (see LICENSE). This includes task instructions, task configuration,
+environment Dockerfiles, rubrics, and the grading harness.
+
+THIRD-PARTY CODE
+
+Each task is built from a public upstream repository. The following material
+is NOT covered by the MIT License above and remains under the license of the
+upstream project it comes from:
+
+  - the reference patches in every task directory:
+        tasks/<task>/solution/oracle.patch
+        tasks/<task>/tests/judge/oracle.patch
+  - any material under tasks/<task>/tests/verify/ or
+    tasks/<task>/tests/validate/ that is adapted from the upstream project,
+    to the extent it is so adapted.
+
+Task directory names begin with the upstream project name. Licenses can vary
+by directory within an upstream repository; the upstream repository is the
+authoritative source for the license of any given file. Full texts of the
+upstream licenses are in LICENSES/.
+
+Task prefix      Upstream repository            Primary license
+---------------  -----------------------------  ---------------------------
+better-auth-     better-auth/better-auth        MIT
+electric-        electric-sql/electric          Apache-2.0
+firezone-        firezone/firezone              Apache-2.0
+firezone-feat-portal-add-recent (elixir/)       Elastic-2.0
+gitea-           go-gitea/gitea                 MIT
+harbor-          harbor-framework/harbor        Apache-2.0
+immich-          immich-app/immich              AGPL-3.0
+paperless-ngx-   paperless-ngx/paperless-ngx    GPL-3.0
+plausible-       plausible/analytics            AGPL-3.0
+posthog-         PostHog/posthog                MIT (mixed, see upstream)
+prefect-         PrefectHQ/prefect              Apache-2.0
+teleport-        gravitational/teleport         AGPL-3.0
+turborepo-       vercel/turborepo               MIT
+
+Environment images clone the upstream repository at build time; that code is
+likewise under its upstream license.

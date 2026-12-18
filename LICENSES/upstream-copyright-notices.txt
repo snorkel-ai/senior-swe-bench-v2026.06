@@ -1,0 +1,34 @@
+Copyright notices from the license files of the upstream projects, as of the
+task base commits. Upstream license files not listed here carry no project
+copyright notice.
+
+better-auth/better-auth  (LICENSE.md, MIT)
+    Copyright (c) 2024 - present, Bereket Engida
+
+firezone/firezone  (LICENSE, Apache-2.0)
+    Copyright 2021-present Firezone, Inc.
+
+go-gitea/gitea  (LICENSE, MIT)
+    Copyright (c) 2016 The Gitea Authors
+    Copyright (c) 2015 The Gogs Authors
+
+gravitational/teleport  (LICENSE, AGPL-3.0)
+    Copyright (C) 2023  Gravitational, Inc.
+
+gravitational/teleport  (api/LICENSE, Apache-2.0)
+    Copyright 2015 Gravitational, Inc.
+
+PostHog/posthog  (LICENSE, MIT)
+    Copyright (c) 2020-2025 PostHog Inc.
+
+PostHog/posthog  (rust/LICENSE, MIT)
+    Copyright (c) 2023 PostHog
+
+PrefectHQ/prefect  (LICENSE, Apache-2.0)
+    Copyright 2019- Prefect Technologies, Inc.
+
+PrefectHQ/prefect  (src/integrations/prefect-dbt/LICENSE, Apache-2.0)
+    Copyright 2021 Prefect Technologies, Inc.
+
+vercel/turborepo  (LICENSE, MIT)
+    Copyright (c) 2026 Vercel, Inc
